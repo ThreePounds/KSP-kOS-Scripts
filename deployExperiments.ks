@@ -13,6 +13,7 @@ core:part:getmodule("ModuleCommand"):setfield("hibernation", true).
 printToTerminal("Running Experiment.").
 runExperiments().
 printToTerminal("Sleeping until homeconnection is restored.").
+wait 10.
 wait until homeConnection:isconnected.
 transmitExperiments().
 
@@ -21,8 +22,8 @@ function deployAntenna {
     parameter deployPart.
     local deployMod is deployPart:getmodule("ModuleDeployableAntenna").
     printToTerminal("Extending: " + deployPart:title).
-    if deployMod:alleventnames:find("extend Antenna") >= 0 { 
-        deployMod:doevent("extend antenna").
+    if deployMod:hasevent("extend antenna") {
+        deployMod:doevent("extend antenna"). 
     } else {
         printToTerminal("Can't extend Antenna.").
     }

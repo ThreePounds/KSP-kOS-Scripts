@@ -14,8 +14,7 @@ runOncePath("init.ks").
 // libaries
 for lib in list(
     "lib/equipment.ks",
-    "lib/navigation.ks",
-    "lib/debug.ks"
+    "lib/navigation.ks"
 ){ runOncePath(loadScript(lib)). }
 
 // mission scripts

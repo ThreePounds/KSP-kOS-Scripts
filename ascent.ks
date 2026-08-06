@@ -1,7 +1,6 @@
 //#include "init.ks"
 //#include "lib/equipment.ks"
 //#include "lib/navigation.ks"
-//#include "lib/debug.ks"
 @lazyGlobal off.
 printToTerminal("===ascent=== V0.0.0").
 
@@ -21,7 +20,7 @@ printToTerminal("Locking steering to straight up. Preserving roll").
 printToTerminal("Roll is: " + round(targetRoll,1) + "°").
 lock steering to targetDir.
 printToTerminal("Target Turn Altitude is: " + targetTurnAltitude).
-local targetDebugVec is drawDebugVector({return 5 * targetDir:vector.}, "Steering", cyan, true).
+// local targetDebugVec is drawDebugVector({return 5 * targetDir:vector.}, "Steering", cyan, true).
 
 function getTurnPitch {    
     local turnProgress is min(1,max(0,(altitude - startTurnAltitude) / targetTurnAltitude)).

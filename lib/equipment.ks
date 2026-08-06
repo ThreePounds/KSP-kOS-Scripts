@@ -1,6 +1,6 @@
 //#include "../init.ks"
 @lazyGlobal off.
-printToTerminal("===equipment=== v0.0.0").
+printToTerminal("===lib/equipment=== v0.0.0").
 
 function getEnginesStatus {
     parameter engineList.
