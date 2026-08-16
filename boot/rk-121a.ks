@@ -4,10 +4,15 @@
 local propEngineMod is 0.
 local propBlades is 0.
 
-copypath("0:/lib/telemetry","1:/").
-runoncepath("telemetry").
+//if not exists("init.ks") { copyPath("0:init", "1:"). }
+//runOncePath("init").
 
-startTelemetry().
+// libaries
+//for lib in list(
+//    "lib/telemetry"
+//){ runOncePath(loadScript(lib)). }
+
+//startTelemetry().
 
 lock scaledthrottle to min(ship:control:pilotmainthrottle * 133.33, 100).
 lock deployAngle to map(ship:control:pilotmainthrottle, 0, 1, 0, 85).

@@ -1,0 +1,292 @@
+[0] - probeCoreSphere.v2
+[0.0]ModuleCommand
+LIST of 3 items:
+[0] = 
+  ["value"] = "(callable) control point: default, is KSPEvent"
+[1] = 
+  ["value"] = "(callable) control from here, is KSPEvent"
+[2] = 
+  ["value"] = "(callable) rename vessel, is KSPEvent"
+[0.1]ModuleKerbNetAccess
+LIST of 1 items:
+[0] = 
+  ["value"] = "(callable) kerbnet access, is KSPEvent"
+[0.2]ModuleDataTransmitter
+LIST of 0 items:
+
+[0.3]ModuleCargoPart
+LIST of 0 items:
+
+[0.4]Configure
+LIST of 0 items:
+
+[0.5]HardDrive
+LIST of 1 items:
+[0] = 
+  ["value"] = "(callable) <b>data</b>: 1.20 mb , is KSPEvent"
+[0.6]Experiment
+LIST of 2 items:
+[0] = 
+  ["value"] = "(callable) _, is KSPEvent"
+[1] = 
+  ["value"] = "(callable) _, is KSPEvent"
+[0.7]Experiment
+LIST of 2 items:
+[0] = 
+  ["value"] = "(callable) _, is KSPEvent"
+[1] = 
+  ["value"] = "(callable) _, is KSPEvent"
+[0.8]Experiment
+LIST of 2 items:
+[0] = 
+  ["value"] = "(callable) _, is KSPEvent"
+[1] = 
+  ["value"] = "(callable) _, is KSPEvent"
+[0.9]Experiment
+LIST of 2 items:
+[0] = 
+  ["value"] = "(callable) <b>telemetry report</b>: <color=#6dcff6>waiting</color>, is KSPEvent"
+[1] = 
+  ["value"] = "(callable) <b>info</b>: <color=#6dcff6><b>0.5</b></color> / <color=#6dcff6><b>0.5</b></color> t-none, is KSPEvent"
+[0.10]Experiment
+LIST of 2 items:
+[0] = 
+  ["value"] = "(callable) _, is KSPEvent"
+[1] = 
+  ["value"] = "(callable) _, is KSPEvent"
+[0.11]Experiment
+LIST of 2 items:
+[0] = 
+  ["value"] = "(callable) _, is KSPEvent"
+[1] = 
+  ["value"] = "(callable) _, is KSPEvent"
+[0.12]Experiment
+LIST of 2 items:
+[0] = 
+  ["value"] = "(callable) _, is KSPEvent"
+[1] = 
+  ["value"] = "(callable) _, is KSPEvent"
+[0.13]ModulePartVariants
+LIST of 0 items:
+
+[0.14]ModuleTechnicolor
+LIST of 0 items:
+
+[0.15]KOSNameTag
+LIST of 1 items:
+[0] = 
+  ["value"] = "(callable) change name tag, is KSPEvent"
+[0.16]ShipEffectsCollisions
+LIST of 0 items:
+
+[0.17]Sensor
+LIST of 0 items:
+
+[0.18]Sensor
+LIST of 0 items:
+
+[0.19]kOSProcessor
+LIST of 3 items:
+[0] = 
+  ["value"] = "(callable) open terminal, is KSPEvent"
+[1] = 
+  ["value"] = "(callable) close terminal, is KSPEvent"
+[2] = 
+  ["value"] = "(callable) toggle power, is KSPEvent"
+[0.20]ModuleTripLogger
+LIST of 0 items:
+
+[1] - Mite
+[1.0]ModuleEnginesFX
+LIST of 1 items:
+[0] = 
+  ["value"] = "(callable) activate engine, is KSPEvent"
+[1.1]ModuleSurfaceFX
+LIST of 0 items:
+
+[1.2]ModuleJettison
+LIST of 0 items:
+
+[1.3]ModuleCargoPart
+LIST of 0 items:
+
+[1.4]ModuleTweakMaxResource
+LIST of 0 items:
+
+[1.5]FXModuleThrottleEffects
+LIST of 0 items:
+
+[1.6]FXModuleThrottleEffects
+LIST of 0 items:
+
+[1.7]ModuleColorChanger
+LIST of 0 items:
+
+[1.8]ModuleColorChanger
+LIST of 0 items:
+
+[1.9]ModuleTechnicolor
+LIST of 0 items:
+
+[1.10]EngineLightEffect
+LIST of 0 items:
+
+[1.11]KOSNameTag
+LIST of 1 items:
+[0] = 
+  ["value"] = "(callable) change name tag, is KSPEvent"
+[1.12]ModuleWaterfallFX
+LIST of 0 items:
+
+[1.13]ShipEffectsCollisions
+LIST of 0 items:
+
+[1.14]RSE_Engines
+LIST of 0 items:
+
+[1.15]ModuleB9PartSwitch
+LIST of 0 items:
+
+[2] - basicFin
+[2.0]ModuleLiftingSurface
+LIST of 0 items:
+
+[2.1]ModuleCargoPart
+LIST of 0 items:
+
+[2.2]ModuleTechnicolor
+LIST of 0 items:
+
+[2.3]KOSNameTag
+LIST of 1 items:
+[0] = 
+  ["value"] = "(callable) change name tag, is KSPEvent"
+[2.4]ShipEffectsCollisions
+LIST of 0 items:
+
+[3] - basicFin
+[3.0]ModuleLiftingSurface
+LIST of 0 items:
+
+[3.1]ModuleCargoPart
+LIST of 0 items:
+
+[3.2]ModuleTechnicolor
+LIST of 0 items:
+
+[3.3]KOSNameTag
+LIST of 1 items:
+[0] = 
+  ["value"] = "(callable) change name tag, is KSPEvent"
+[3.4]ShipEffectsCollisions
+LIST of 0 items:
+
+[4] - basicFin
+[4.0]ModuleLiftingSurface
+LIST of 0 items:
+
+[4.1]ModuleCargoPart
+LIST of 0 items:
+
+[4.2]ModuleTechnicolor
+LIST of 0 items:
+
+[4.3]KOSNameTag
+LIST of 1 items:
+[0] = 
+  ["value"] = "(callable) change name tag, is KSPEvent"
+[4.4]ShipEffectsCollisions
+LIST of 0 items:
+
+[5] - basicFin
+[5.0]ModuleLiftingSurface
+LIST of 0 items:
+
+[5.1]ModuleCargoPart
+LIST of 0 items:
+
+[5.2]ModuleTechnicolor
+LIST of 0 items:
+
+[5.3]KOSNameTag
+LIST of 1 items:
+[0] = 
+  ["value"] = "(callable) change name tag, is KSPEvent"
+[5.4]ShipEffectsCollisions
+LIST of 0 items:
+
+[6] - batteryPack
+[6.0]ModuleCargoPart
+LIST of 0 items:
+
+[6.1]ModuleTechnicolor
+LIST of 0 items:
+
+[6.2]KOSNameTag
+LIST of 1 items:
+[0] = 
+  ["value"] = "(callable) change name tag, is KSPEvent"
+[6.3]ShipEffectsCollisions
+LIST of 0 items:
+
+[7] - batteryPack
+[7.0]ModuleCargoPart
+LIST of 0 items:
+
+[7.1]ModuleTechnicolor
+LIST of 0 items:
+
+[7.2]KOSNameTag
+LIST of 1 items:
+[0] = 
+  ["value"] = "(callable) change name tag, is KSPEvent"
+[7.3]ShipEffectsCollisions
+LIST of 0 items:
+
+[8] - sensorThermometer
+[8.0]ModuleCargoPart
+LIST of 0 items:
+
+[8.1]Experiment
+LIST of 2 items:
+[0] = 
+  ["value"] = "(callable) _, is KSPEvent"
+[1] = 
+  ["value"] = "(callable) _, is KSPEvent"
+[8.2]ModuleTechnicolor
+LIST of 0 items:
+
+[8.3]Sensor
+LIST of 0 items:
+
+[8.4]KOSNameTag
+LIST of 1 items:
+[0] = 
+  ["value"] = "(callable) change name tag, is KSPEvent"
+[8.5]ShipEffectsCollisions
+LIST of 0 items:
+
+[9] - kerbalism-antenna
+[9.0]ModuleDeployableAntenna
+LIST of 1 items:
+[0] = 
+  ["value"] = "(callable) retract antenna, is KSPEvent"
+[9.1]ModuleDataTransmitter
+LIST of 0 items:
+
+[9.2]ModuleCargoPart
+LIST of 0 items:
+
+[9.3]KOSNameTag
+LIST of 1 items:
+[0] = 
+  ["value"] = "(callable) change name tag, is KSPEvent"
+[9.4]ShipEffectsCollisions
+LIST of 0 items:
+
+[9.5]PlannerController
+LIST of 0 items:
+
+[9.6]Reliability
+LIST of 0 items:
+

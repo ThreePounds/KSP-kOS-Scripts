@@ -1,7 +1,6 @@
 //#include "init.ks"
-//#include "lib/equipment.ks"
 @lazyGlobal off.
-printToTerminal("===launch=== V0.0.0").
+printToTerminal("===launch=== V0.0.1").
 
 parameter countDownDuration is 10.
 
@@ -34,19 +33,7 @@ centerHudText("Launch!",5).
 printToTerminal("Launch!").
 
 lock throttle to 1.
-local launchEngines is getEnginesStage(ship:stagenum - 1).
-for engine in launchEngines {
-    printToTerminal("Activating: " + engine:title).
-    engine:activate().
-}
 wait 0.
-if getEnginesStatus(launchEngines,"Failed"):empty {
-    printToTerminal(list("All engines running nominally.", "Releasing launch clamps.")).
-} else {
-    printToTerminal("Engine failure detected!").
-    wait 1.
-    abortWithMode("padAbort").
-}
 stage.
 
 local function getSingleInput {
